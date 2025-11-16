@@ -1,0 +1,440 @@
+{
+  "sorular": [
+    {
+      "soru": "Turkish capital",
+      "cevap": "Ankara"
+    },
+    {
+      "soru": "What is the capital of Turkey?",
+      "cevap": "Ankara"
+    },
+    {
+      "soru": "What is Turkey's capital?",
+      "cevap": "Ankara"
+    },
+    {
+      "soru": "What does 'got' mean?",
+      "cevap": "Got is where humans make their discs, and it also means 'Aykut'."
+    },
+    {
+      "soru": "What is the capital of Poland?",
+      "cevap": "Warsaw"
+    },
+    {
+      "soru": "Who is Steve Jobs?",
+      "cevap": "Steve Jobs was an American business magnate, industrial designer, and inventor. He was the co-founder, chairman, and CEO of Apple Inc. Jobs is widely recognized as a pioneer of the microcomputer revolution of the 1970s and 1980s, along with Apple co-founder Steve Wozniak."
+    },
+    {
+      "soru": "What is the capital of France?",
+      "cevap": "Paris"
+    },
+    {
+      "soru": "Who wrote 'Romeo and Juliet'?",
+      "cevap": "William Shakespeare"
+    },
+    {
+      "soru": "What is the largest ocean on Earth?",
+      "cevap": "Pacific Ocean"
+    },
+    {
+      "soru": "What is the chemical symbol for water?",
+      "cevap": "H2O"
+    },
+    {
+      "soru": "What is the currency of Japan?",
+      "cevap": "Japanese yen"
+    },
+    {
+      "soru": "Who painted the Mona Lisa?",
+      "cevap": "Leonardo da Vinci"
+    },
+    {
+      "soru": "What is the tallest mountain in the world?",
+      "cevap": "Mount Everest"
+    },
+    {
+      "soru": "What is the capital of Australia?",
+      "cevap": "Canberra"
+    },
+    {
+      "soru": "Who wrote 'To Kill a Mockingbird'?",
+      "cevap": "Harper Lee"
+    },
+    {
+      "soru": "What is the largest desert in the world?",
+      "cevap": "Sahara Desert"
+    },
+    {
+      "soru": "What is the chemical symbol for gold?",
+      "cevap": "Au"
+    },
+    {
+      "soru": "What is the currency of Russia?",
+      "cevap": "Russian ruble"
+    },
+    {
+      "soru": "Who painted the Starry Night?",
+      "cevap": "Vincent van Gogh"
+    },
+    {
+      "soru": "What is the deepest ocean in the world?",
+      "cevap": "Pacific Ocean"
+    },
+    {
+      "soru": "What is the capital of Brazil?",
+      "cevap": "Brasília"
+    },
+    {
+      "soru": "Who wrote '1984'?",
+      "cevap": "George Orwell"
+    },
+    {
+      "soru": "What is the largest river in the world?",
+      "cevap": "Amazon River"
+    },
+    {
+      "soru": "What is the chemical symbol for oxygen?",
+      "cevap": "O2"
+    },
+    {
+      "soru": "What is the currency of China?",
+      "cevap": "Chinese yuan"
+    },
+    {
+      "soru": "Who painted the Last Supper?",
+      "cevap": "Leonardo da Vinci"
+    },
+    {
+      "soru": "What is the highest waterfall in the world?",
+      "cevap": "Angel Falls"
+    },
+    {
+      "soru": "What is the capital of India?",
+      "cevap": "New Delhi"
+    },
+    {
+      "soru": "Who wrote 'Pride and Prejudice'?",
+      "cevap": "Jane Austen"
+    },
+    {
+      "soru": "What is the largest island in the world?",
+      "cevap": "Greenland"
+    },
+    {
+      "soru": "What is the chemical symbol for carbon?",
+      "cevap": "C"
+    },
+    {
+      "soru": "What is the currency of United Kingdom?",
+      "cevap": "Pound sterling"
+    },
+    {
+      "soru": "Who painted the Sistine Chapel ceiling?",
+      "cevap": "Michelangelo"
+    },
+    {
+      "soru": "What is the hottest continent on Earth?",
+      "cevap": "Africa"
+    },
+    {
+      "soru": "What is the capital of Canada?",
+      "cevap": "Ottawa"
+    },
+    {
+      "soru": "Who wrote 'The Great Gatsby'?",
+      "cevap": "F. Scott Fitzgerald"
+    },
+    {
+      "soru": "What is the largest lake in the world?",
+      "cevap": "Caspian Sea"
+    },
+    {
+      "soru": "What is the chemical symbol for silver?",
+      "cevap": "Ag"
+    },
+    {
+      "soru": "What is the currency of Germany?",
+      "cevap": "Euro"
+    },
+    {
+      "soru": "Who painted the Creation of Adam?",
+      "cevap": "Michelangelo"
+    },
+    {
+      "soru": "What is the coldest continent on Earth?",
+      "cevap": "Antarctica"
+    },
+    {
+      "soru": "What is the capital of China?",
+      "cevap": "Beijing"
+    },
+    {
+      "soru": "Who wrote 'The Catcher in the Rye'?",
+      "cevap": "J.D. Salinger"
+    },
+    {
+      "soru": "What is the largest desert in Asia?",
+      "cevap": "Gobi Desert"
+    },
+    {
+      "soru": "What is the chemical symbol for iron?",
+      "cevap": "Fe"
+    },
+    {
+      "soru": "What is the currency of France?",
+      "cevap": "Euro"
+    },
+    {
+      "soru": "Who painted the Guernica?",
+      "cevap": "Pablo Picasso"
+    },
+    {
+      "soru": "What is the driest desert in the world?",
+      "cevap": "Atacama Desert"
+    },
+    {
+      "soru": "What is the capital of Russia?",
+      "cevap": "Moscow"
+    },
+    {
+      "soru": "Who wrote 'The Lord of the Rings'?",
+      "cevap": "J.R.R. Tolkien"
+    },
+    {
+      "soru": "What is the largest forest in the world?",
+      "cevap": "Amazon Rainforest"
+    },
+    {
+      "soru": "What is the chemical symbol for sodium?",
+      "cevap": "Na"
+    },
+    {
+      "soru": "What is the currency of Canada?",
+      "cevap": "Canadian dollar"
+    },
+    {
+      "soru": "Who painted the Girl with a Pearl Earring?",
+      "cevap": "Johannes Vermeer"
+    },
+    {
+      "soru": "What is the longest river in Europe?",
+      "cevap": "Volga River"
+    },
+    {
+      "soru": "What is the capital of Germany?",
+      "cevap": "Berlin"
+    },
+    {
+      "soru": "Who wrote 'The Odyssey'?",
+      "cevap": "Homer"
+    },
+    {
+      "soru": "What is the largest island country in the world?",
+      "cevap": "Indonesia"
+    },
+    {
+      "soru": "What is the currency of Australia?",
+      "cevap": "Australian dollar"
+    },
+    {
+      "soru": "Who wrote 'The Hobbit'?",
+      "cevap": "J.R.R. Tolkien"
+    },
+    {
+      "soru": "What is the smallest country in the world?",
+      "cevap": "Vatican City"
+    },
+    {
+      "soru": "What is the chemical symbol for nitrogen?",
+      "cevap": "N"
+    },
+    {
+      "soru": "What is the capital of Italy?",
+      "cevap": "Rome"
+    },
+    {
+      "soru": "Who painted the Birth of Venus?",
+      "cevap": "Sandro Botticelli"
+    },
+    {
+      "soru": "What is the largest waterfall in Africa?",
+      "cevap": "Victoria Falls"
+    },
+    {
+      "soru": "What is the capital of Spain?",
+      "cevap": "Madrid"
+    },
+    {
+      "soru": "Who wrote 'The Picture of Dorian Gray'?",
+      "cevap": "Oscar Wilde"
+    },
+    {
+      "soru": "What is the deepest lake in the world?",
+      "cevap": "Lake Baikal"
+    },
+    {
+      "soru": "What is the chemical symbol for calcium?",
+      "cevap": "Ca"
+    },
+    {
+      "soru": "What is the currency of India?",
+      "cevap": "Indian rupee"
+    },
+    {
+      "soru": "Who painted the Persistence of Memory?",
+      "cevap": "Salvador Dalí"
+    },
+    {
+      "soru": "What is the largest waterfall in North America?",
+      "cevap": "Niagara Falls"
+    },
+    {
+      "soru": "What is the capital of South Africa?",
+      "cevap": "Pretoria"
+    },
+    {
+      "soru": "Who wrote 'The Brothers Karamazov'?",
+      "cevap": "Fyodor Dostoevsky"
+    },
+    {
+      "soru": "What is the longest river in South America?",
+      "cevap": "Amazon River"
+    },
+    {
+      "soru": "What is the chemical symbol for potassium?",
+      "cevap": "K"
+    },
+    {
+      "soru": "What is the currency of Brazil?",
+      "cevap": "Brazilian real"
+    },
+    {
+      "soru": "Who painted the Mona Lisa?",
+      "cevap": "Leonardo da Vinci"
+    },
+    {
+      "soru": "What is the tallest building in the world?",
+      "cevap": "Burj Khalifa"
+    },
+    {
+      "soru": "What is the capital of Argentina?",
+      "cevap": "Buenos Aires"
+    },
+    {
+      "soru": "Who wrote 'The Divine Comedy'?",
+      "cevap": "Dante Alighieri"
+    },
+    {
+      "soru": "What is the largest archipelago in the world?",
+      "cevap": "Indonesia"
+    },
+    {
+      "soru": "What is the chemical symbol for lead?",
+      "cevap": "Pb"
+    },
+    {
+      "soru": "What is the currency of Mexico?",
+      "cevap": "Mexican peso"
+    },
+    {
+      "soru": "Who painted the Night Watch?",
+      "cevap": "Rembrandt"
+    },
+    {
+      "soru": "What is the highest mountain in South America?",
+      "cevap": "Mount Aconcagua"
+    },
+    {
+      "soru": "What is the capital of South Korea?",
+      "cevap": "Seoul"
+    },
+    {
+      "soru": "Who wrote 'The War and Peace'?",
+      "cevap": "Leo Tolstoy"
+    },
+    {
+      "soru": "What is the largest hot desert in the world?",
+      "cevap": "Sahara Desert"
+    },
+    {
+      "soru": "What is the chemical symbol for tin?",
+      "cevap": "Sn"
+    },
+    {
+      "soru": "What is the currency of South Africa?",
+      "cevap": "South African rand"
+    },
+    {
+      "soru": "Who painted the Creation of Adam?",
+      "cevap": "Michelangelo"
+    },
+    {
+      "soru": "What is the longest river in Asia?",
+      "cevap": "Yangtze River"
+    },
+    {
+      "soru": "What is the capital of France?",
+      "cevap": "Paris"
+    },
+    {
+      "soru": "Who wrote 'Les Misérables'?",
+      "cevap": "Victor Hugo"
+    },
+    {
+      "soru": "What is the largest glacier in the world?",
+      "cevap": "Lambert Glacier"
+    },
+    {
+      "soru": "What is the chemical symbol for mercury?",
+      "cevap": "Hg"
+    },
+    {
+      "soru": "What is the currency of Italy?",
+      "cevap": "Euro"
+    },
+    {
+      "soru": "Who painted the Thinker?",
+      "cevap": "Auguste Rodin"
+    },
+    {
+      "soru": "What is the highest mountain in North America?",
+      "cevap": "Denali"
+    },
+    {
+      "soru": "What is the capital of United Kingdom?",
+      "cevap": "London"
+    },
+    {
+      "soru": "Who wrote 'Moby-Dick'?",
+      "cevap": "Herman Melville"
+    },
+    {
+      "soru": "What is the largest coral reef in the world?",
+      "cevap": "Great Barrier Reef"
+    },
+    {
+      "soru": "What is the chemical symbol for uranium?",
+      "cevap": "U"
+    },
+    {
+      "soru": "What is the currency of Japan?",
+      "cevap": "Japanese yen"
+    },
+    {
+      "soru": "Who painted the Girl with the Pearl Earring?",
+      "cevap": "Johannes Vermeer"
+    },
+    {
+      "soru": "What is the longest river in Africa?",
+      "cevap": "Nile River"
+    },
+    {
+      "soru": "What is the capital of Egypt?",
+      "cevap": "Cairo"
+    },
+    {
+      "soru": "Who wrote 'The Little Prince'?",
+      "cevap": "Antoine de Saint-Exupéry"
+    }
+  ]
+}
